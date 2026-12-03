@@ -123,7 +123,13 @@ if __name__ == "__main__":
             f"{pH_d:>9.2f} {dic_d * 1000:>13.2f} {alk_r * 1000:>11.3f} "
             f"{alk_d * 1000:>10.3f} {si:>6.2f} {stored_mM:>10.2f} {stored_kg:>10.3f}"
         )
-
+header = (
+    f"{'pCO2':>10} {'pH reactor':>12} {'DIC reactor':>13} "
+    f"{'pH degassed':>13} {'DIC degassed':>14} {'Alk before':>12} "
+    f"{'Alk after':>11} {'SI':>8} {'Stored mM':>11} "
+    f"{'kg CO2/m3':>12} {'Stored full ppt kg/m3':>23}"
+)
+print(header)
 print(
     f"{p_co2_reactor:>10.5f} "
     f"{pH_reactor:>12.3f} "
