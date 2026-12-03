@@ -123,3 +123,17 @@ if __name__ == "__main__":
             f"{pH_d:>9.2f} {dic_d * 1000:>13.2f} {alk_r * 1000:>11.3f} "
             f"{alk_d * 1000:>10.3f} {si:>6.2f} {stored_mM:>10.2f} {stored_kg:>10.3f}"
         )
+
+print(
+    f"{p_co2_reactor:>10.5f} "
+    f"{pH_reactor:>12.3f} "
+    f"{dic_reactor * 1000:>13.3f} "
+    f"{pH_degas:>13.3f} "
+    f"{dic_degas * 1000:>14.3f} "
+    f"{alkalinity_reactor * 1000:>12.3f} "
+    f"{alkalinity_degas * 1000:>11.3f} "
+    f"{si:>8.3f} "
+    f"{stored_mmol:>11.3f} "
+    f"{stored_kg_m3:>12.3f} "
+    f"{stored_full_precipitation_kg_m3:>23.3f}"
+)
