@@ -214,3 +214,24 @@ if __name__ == "__main__":
             f"{b['eff_upper']:>7.0%} {b['gross_lower']:>10.1f} {b['net_lower']:>8.1f} "
             f"{b['eff_lower']:>8.0%}"
         )
+
+    # Figure: net balance across reactor pressures
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+
+    pressures = np.logspace(-2, 0, 40)
+    rows = [net_balance(p) for p in pressures]
+    fig, ax = plt.subplots(figsize=(7, 4.2))
+    ax.plot(pressures, [r["net_upper"] for r in rows], label="Net, no reprecipitation (upper bound)")
+    ax.plot(pressures, [r["net_lower"] for r in rows], label="Net, full reprecipitation (lower bound)")
+    ax.plot(pressures, [r["emissions"] for r in rows], "--", label="Process emissions")
+    ax.axhline(0, color="grey", linewidth=0.8)
+    ax.set_xscale("log")
+    ax.set_xlabel("Reactor CO$_2$ pressure (atm)")
+    ax.set_ylabel("kg CO$_2$e per tonne limestone dissolved")
+    ax.set_title("Net CO$_2$ balance of accelerated limestone weathering")
+    ax.legend(frameon=False, fontsize=9)
+    fig.tight_layout()
+    fig.savefig("net_balance.png", dpi=200)
+    print("Figure saved as net_balance.png")
