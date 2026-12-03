@@ -107,10 +107,17 @@ def degas_no_precipitation(ca_fixed, p_air=P_AIR):
 if __name__ == "__main__":
     reactor_pressures = [0.00042, 0.01, 0.1, 1.0]
 
+    # Lower bound: after full calcite reprecipitation the water returns to
+    # calcite equilibrium at air pCO2, i.e. solver 1 at P_AIR,
+    # whatever the reactor pressure was.
+    _, ca_air, dic_air, _ = reactor_equilibrium(P_AIR)
+    stored_full_ppt_kg_m3 = (dic_air - ca_air) * M_CO2
+
     header = (
         f"{'pCO2 atm':>9} {'pH reac':>8} {'DIC reac mM':>12} "
         f"{'pH degas':>9} {'DIC degas mM':>13} {'Alk before':>11} "
-        f"{'Alk after':>10} {'SI':>6} {'stored mM':>10} {'kg CO2/m3':>10}"
+        f"{'Alk after':>10} {'SI':>6} {'stored mM':>10} "
+        f"{'kg CO2/m3':>10} {'full ppt kg/m3':>15}"
     )
     print(header)
 
@@ -121,25 +128,6 @@ if __name__ == "__main__":
         print(
             f"{p_co2:>9.5f} {pH_r:>8.2f} {dic_r * 1000:>12.2f} "
             f"{pH_d:>9.2f} {dic_d * 1000:>13.2f} {alk_r * 1000:>11.3f} "
-            f"{alk_d * 1000:>10.3f} {si:>6.2f} {stored_mM:>10.2f} {stored_kg:>10.3f}"
+            f"{alk_d * 1000:>10.3f} {si:>6.2f} {stored_mM:>10.2f} "
+            f"{stored_kg:>10.3f} {stored_full_ppt_kg_m3:>15.3f}"
         )
-header = (
-    f"{'pCO2':>10} {'pH reactor':>12} {'DIC reactor':>13} "
-    f"{'pH degassed':>13} {'DIC degassed':>14} {'Alk before':>12} "
-    f"{'Alk after':>11} {'SI':>8} {'Stored mM':>11} "
-    f"{'kg CO2/m3':>12} {'Stored full ppt kg/m3':>23}"
-)
-print(header)
-print(
-    f"{p_co2_reactor:>10.5f} "
-    f"{pH_reactor:>12.3f} "
-    f"{dic_reactor * 1000:>13.3f} "
-    f"{pH_degas:>13.3f} "
-    f"{dic_degas * 1000:>14.3f} "
-    f"{alkalinity_reactor * 1000:>12.3f} "
-    f"{alkalinity_degas * 1000:>11.3f} "
-    f"{si:>8.3f} "
-    f"{stored_mmol:>11.3f} "
-    f"{stored_kg_m3:>12.3f} "
-    f"{stored_full_precipitation_kg_m3:>23.3f}"
-)
