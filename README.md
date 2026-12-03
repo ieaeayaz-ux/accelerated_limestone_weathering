@@ -65,7 +65,7 @@ The model assumes fossil or limestone-derived point-source CO2, for example from
 - Grinding: pilot-scale limestone grinding testwork, University of the Witwatersrand: https://wiredspace.wits.ac.za/server/api/core/bitstreams/ae83806c-ddfb-412a-8613-7eb925a88f83/content
 - Road freight framework: Umweltbundesamt, Texte 108/2025: https://www.umweltbundesamt.de/system/files/medien/11850/publikationen/108_2025_texte.pdf
 - Quarrying: life cycle assessment of limestone quarrying operations in Thailand: https://www.researchgate.net/publication/321637649_Assessment_of_Environmental_Impacts_of_Limestone_Quarrying_Operations_in_Thailand
-- Electricity emission factor: Umweltbundesamt, CO2 emission factor of German electricity consumption, 2025 estimate
+- Electricity emission factor: Umweltbundesamt, *CO₂-Emissionen pro Kilowattstunde Strom 2025*. https://www.umweltbundesamt.de/themen/co2-emissionen-pro-kilowattstunde-strom-2025-nur
   
 
 ## Run
