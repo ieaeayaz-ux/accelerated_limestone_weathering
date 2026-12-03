@@ -1,4 +1,4 @@
-# Accelerated limestone weathering: equilibrium model
+
 # Accelerated limestone weathering: equilibrium and net CO2 balance model
 
 How much CO2 can water store as bicarbonate when it dissolves limestone under elevated CO2 pressure, how much of it stays after the water meets air, and what is left after the emissions of quarrying, grinding, transport and pumping?
@@ -64,7 +64,7 @@ The model assumes fossil or limestone-derived point-source CO2, for example from
 ## Sources
 - Grinding: pilot-scale limestone grinding testwork, University of the Witwatersrand: https://wiredspace.wits.ac.za/server/api/core/bitstreams/ae83806c-ddfb-412a-8613-7eb925a88f83/content
 - Road freight framework: Umweltbundesamt, Texte 108/2025: https://www.umweltbundesamt.de/system/files/medien/11850/publikationen/108_2025_texte.pdf
-- Quarrying: life cycle assessment of limestone quarrying operations in Thailand: doi: 10.1515/rtuect-2017-0011
+- Quarrying: life cycle assessment of limestone quarrying operations in Thailand: https://www.researchgate.net/publication/321637649_Assessment_of_Environmental_Impacts_of_Limestone_Quarrying_Operations_in_Thailand
 - Electricity emission factor: Umweltbundesamt, CO2 emission factor of German electricity consumption, 2025 estimate
   
 
