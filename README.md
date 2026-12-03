@@ -19,3 +19,11 @@ Stored CO2 = DIC - [Ca2+] (only the carbon taken from the gas counts; the carbon
 ## Run
 pip install -r requirements.txt
 python weathering_model.py
+
+## Key result
+
+At a reactor CO2 pressure of 1 atm, the model predicts an upper-bound CO2 storage of about 0.244 kg CO2 per m3 of water before calcite precipitation. If the discharged water fully re-equilibrates with air and all excess calcite precipitates, the lower-bound durable storage is about 0.022 kg CO2 per m3 of water.
+
+The lower-bound value is the same as natural limestone weathering at atmospheric CO2 and does not depend on the reactor CO2 pressure. This is because, after degassing and complete calcite precipitation, the water returns to the same calcite-saturated equilibrium state regardless of the pressure used in the reactor.
+
+Therefore, durable CO2 storage depends mainly on preventing or limiting calcite reprecipitation after the treated water is discharged. Higher reactor CO2 pressure can increase temporary dissolved inorganic carbon, but it does not by itself guarantee a proportional increase in permanent storage.
